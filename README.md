@@ -5,6 +5,8 @@ WheelWell-AutoCare is a mobile app that helps car owners and professional driver
 
 React + Vite PWA. Everything is local-first: the garage lives in `localStorage`, there is no backend and no SMS or email is sent.
 
+Live: [dera-prog.github.io/Wheel-Autocare](https://dera-prog.github.io/Wheel-Autocare/) (GitHub Pages, deployed by `.github/workflows/deploy-pages.yml` on every push to `main`) and [wheelwell-autocare.vercel.app](https://wheelwell-autocare.vercel.app).
+
 ```bash
 npm install
 npm run dev       # http://localhost:5183
