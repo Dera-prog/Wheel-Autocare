@@ -2,7 +2,10 @@ import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import { VitePWA } from 'vite-plugin-pwa'
 
+declare const process: { env: Record<string, string | undefined> }
+
 export default defineConfig({
+  base: process.env.GITHUB_PAGES ? '/Wheel-Autocare/' : '/',
   plugins: [
     react(),
     VitePWA({
@@ -16,16 +19,15 @@ export default defineConfig({
         background_color: '#ffffff',
         display: 'standalone',
         orientation: 'portrait',
-        start_url: '/',
+        start_url: '.',
         icons: [
-          { src: '/assets/icon-192.png', sizes: '192x192', type: 'image/png' },
-          { src: '/assets/icon-512.png', sizes: '512x512', type: 'image/png' },
-          { src: '/assets/icon-maskable.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' }
+          { src: 'assets/icon-192.png', sizes: '192x192', type: 'image/png' },
+          { src: 'assets/icon-512.png', sizes: '512x512', type: 'image/png' },
+          { src: 'assets/icon-maskable.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' }
         ]
       },
       workbox: {
-        globPatterns: ['**/*.{js,css,html,png,svg,woff2,webp}'],
-        navigateFallback: '/index.html'
+        globPatterns: ['**/*.{js,css,html,png,svg,woff2,webp}']
       }
     })
   ],

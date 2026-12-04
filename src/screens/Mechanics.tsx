@@ -1,4 +1,5 @@
 import { useMemo, useState } from 'react'
+import { asset } from '../asset'
 import { motion } from 'framer-motion'
 import {
   Clock,
@@ -41,7 +42,7 @@ export default function Mechanics() {
       <ScreenHeader title="Mechanics near you" sub="Lagos · verified workshops" />
 
       <div className="map-banner">
-        <img src="/assets/garage.webp" alt="A workshop in Lagos" />
+        <img src={asset('assets/garage.webp')} alt="A workshop in Lagos" />
         <span className="map-banner-badge">
           <MapPin size={14} weight="fill" color="var(--brand)" />
           {MECHANICS.length} workshops · within 10 km

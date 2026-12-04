@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useState } from 'react'
+import { asset } from '../asset'
 import {
   animate,
   motion,
@@ -566,7 +567,7 @@ export default function Ads({ onDone }: { onDone: () => void }) {
       <div className="ad-noise" />
 
       <div className="ad-top">
-        <img src="/assets/logo-white.png" alt="WheelWell" style={{ width: 118, opacity: 0.94 }} />
+        <img src={asset('assets/logo-white.png')} alt="WheelWell" style={{ width: 118, opacity: 0.94 }} />
         <button className="ad-skip" onClick={onDone} type="button">
           Skip
         </button>

@@ -1,4 +1,5 @@
 import { useMemo, useState } from 'react'
+import { asset } from '../asset'
 import { AnimatePresence, motion } from 'framer-motion'
 import type { Icon } from '@phosphor-icons/react'
 import {
@@ -174,7 +175,7 @@ export default function Home({
         animate={{ opacity: 1, y: 0, scale: 1 }}
         transition={{ duration: 0.6, ease: EASE, delay: 0.06 }}
       >
-        <img src="/assets/hero-car.webp" alt={`${vehicle.make} ${vehicle.model}`} />
+        <img src={asset('assets/hero-car.webp')} alt={`${vehicle.make} ${vehicle.model}`} />
         <div className="hero-body">
           <span className="hero-plate">{vehicle.plate}</span>
           <div>

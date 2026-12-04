@@ -2,6 +2,7 @@ import { useState, type FormEvent } from 'react'
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
 import { ArrowRight, Eye, EyeSlash, Fingerprint, SealCheck, Sparkle } from '@phosphor-icons/react'
 import { useStore } from '../store'
+import { asset } from '../asset'
 import { EASE, SPRING } from '../ui'
 
 const BLOBS = [
@@ -78,7 +79,7 @@ export default function Auth({ onDone }: { onDone: () => void }) {
 
       <div className="auth-inner">
         <motion.img
-          src="/assets/logo-white.png"
+          src={asset('assets/logo-white.png')}
           alt="WheelWell AutoCare"
           className="auth-logo"
           initial={{ opacity: 0, y: 18, filter: 'blur(12px)' }}

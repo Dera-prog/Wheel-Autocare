@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
 import { EASE } from '../ui'
+import { asset } from '../asset'
 
 const STATUS = ['Opening your garage', 'Checking renewals', 'Securing documents']
 
@@ -129,7 +130,7 @@ export default function Splash({ onDone }: { onDone: () => void }) {
           </motion.div>
 
           <motion.img
-            src="/assets/logo.png"
+            src={asset('assets/logo.png')}
             alt="WheelWell AutoCare"
             className="splash-logo"
             initial={{ clipPath: 'inset(0 100% 0 0)' }}
